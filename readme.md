@@ -195,6 +195,14 @@ Useful for copy-paste or presentations.
 
 ---
 
+### Select and Scroll
+
+- **Drag** to select inside a pane; the mouse wheel still scrolls and the selection moves with the text.
+- **Shift + drag** makes a Ghostty selection instead, which Ghostty clears on the first scroll because Zellij owns the mouse.
+- **Visual block over the history**: `Ctrl + s` then `e` opens the pane scrollback in `$EDITOR` (`vi` if unset), where `Ctrl + v` and scrolling work as usual.
+
+---
+
 ## Makefile Commands
 
 | Command | Description |
