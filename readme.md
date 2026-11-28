@@ -163,6 +163,7 @@ So all bindings using **Alt** can be triggered with the **Option (⌥)** key.
 
 ### Search Mode
 
+- **Search the pane right away**: `Ctrl + f` or `Cmd + f` (Ghostty sends `Ctrl + f` to Zellij)
 - **Enter search mode**: `Ctrl + s`
 - **Type a new search query**: `s` (Enters `TYPE-SEARCH` mode)
 - **Go to next match**: `n`
@@ -171,6 +172,8 @@ So all bindings using **Alt** can be triggered with the **Option (⌥)** key.
 - **Toggle whole word matching**: `o`
 - **Toggle search wrap**: `w`
 - **Exit search / Return to normal mode**: `Esc` or `Ctrl + c`
+
+Zellij keeps the pane history, so Ghostty's own search can't see it. Ghostty's search is still in the command palette (`Cmd + Shift + p`). To send `Ctrl + f` to the app instead (e.g. page down in Neovim), lock Zellij first with `Ctrl + g`.
 
 ---
 
